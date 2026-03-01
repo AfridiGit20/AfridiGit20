@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Riaz Afridi</h1>
 <h3 align="center">CSE Student at United International University</h3>
 <p align="center">
-  <img src="YOUR_IMAGE_LINK" width="180" style="border-radius:50%;" />
+  <img src="(https://github.com/AfridiGit20/AfridiGit20/blob/main/my.jpeg)" width="180" style="border-radius:50%;" />
 </p>
 <!-- ================== BANNER ================== -->
 <p align="center">
